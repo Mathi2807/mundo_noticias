@@ -8,8 +8,9 @@
   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
  },
  "onu_ambiente": {
-  "ok": false,
-  "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  "ok": true,
+  "items": 8,
+  "seg": 2.1
  },
  "onu_cultura_educ": {
   "ok": false,
@@ -23,12 +24,12 @@
  "bbc_mundo": {
   "ok": true,
   "items": 8,
-  "seg": 10.6
+  "seg": 8.0
  },
  "dw_es": {
   "ok": true,
   "items": 8,
-  "seg": 17.6
+  "seg": 23.0
  },
  "unafut": {
   "ok": false,
@@ -37,7 +38,7 @@
  "mep": {
   "ok": true,
   "items": 8,
-  "seg": 9.8
+  "seg": 10.6
  },
  "salud": {
   "ok": false,
@@ -50,12 +51,12 @@
  "ucr": {
   "ok": true,
   "items": 8,
-  "seg": 22.6
+  "seg": 17.2
  },
  "tec": {
   "ok": true,
   "items": 1,
-  "seg": 5.3
+  "seg": 5.9
  },
  "ccss": {
   "ok": false,
