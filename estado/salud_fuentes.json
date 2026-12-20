@@ -23,12 +23,12 @@
  "bbc_mundo": {
   "ok": true,
   "items": 8,
-  "seg": 7.2
+  "seg": 8.4
  },
  "dw_es": {
   "ok": true,
   "items": 8,
-  "seg": 79.3
+  "seg": 71.1
  },
  "unafut": {
   "ok": false,
@@ -37,7 +37,7 @@
  "mep": {
   "ok": true,
   "items": 8,
-  "seg": 10.7
+  "seg": 10.5
  },
  "salud": {
   "ok": false,
@@ -50,12 +50,12 @@
  "ucr": {
   "ok": true,
   "items": 8,
-  "seg": 20.6
+  "seg": 18.9
  },
  "tec": {
   "ok": true,
   "items": 1,
-  "seg": 6.7
+  "seg": 5.1
  },
  "ccss": {
   "ok": false,
