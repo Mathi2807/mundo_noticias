@@ -2,7 +2,7 @@
  "onu_all": {
   "ok": true,
   "items": 8,
-  "seg": 1.7
+  "seg": 1.2
  },
  "onu_salud": {
   "ok": false,
@@ -28,7 +28,7 @@
  "dw_es": {
   "ok": true,
   "items": 8,
-  "seg": 71.1
+  "seg": 24.8
  },
  "unafut": {
   "ok": false,
@@ -37,7 +37,7 @@
  "mep": {
   "ok": true,
   "items": 8,
-  "seg": 10.5
+  "seg": 9.3
  },
  "salud": {
   "ok": false,
@@ -50,12 +50,12 @@
  "ucr": {
   "ok": true,
   "items": 8,
-  "seg": 18.9
+  "seg": 16.0
  },
  "tec": {
   "ok": true,
   "items": 1,
-  "seg": 5.1
+  "seg": 4.6
  },
  "ccss": {
   "ok": false,
