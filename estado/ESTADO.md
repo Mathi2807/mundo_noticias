@@ -1,23 +1,8 @@
 # Estado de Mundo Noticias
 
-Último bucle preparado: 2026-12-22 01:19 (UTC)
-Sale al aire hacia las 20:59 hora de Costa Rica · franja: Mundo en Positivo · duración objetivo: 90 min
-Notas leídas: 9 (de repaso: 3)
+Último bucle preparado: 2026-12-22 08:45 (UTC)
+Sale al aire hacia las 04:25 hora de Costa Rica · franja: Mundo en Calma · duración objetivo: 30 min
+Notas leídas: 0 (de repaso: 0)
 
 ## Fuentes
 
-- ✅ bbc_mundo
-- ❌ ccss
-- ✅ dw_es
-- ✅ mep
-- ✅ onu_all
-- ✅ onu_ambiente
-- ❌ onu_cultura_educ
-- ❌ onu_desarrollo
-- ✅ onu_salud
-- ❌ presidencia
-- ❌ salud
-- ❌ sinac
-- ✅ tec
-- ✅ ucr
-- ❌ unafut
