@@ -2,20 +2,21 @@
  "onu_all": {
   "ok": true,
   "items": 8,
-  "seg": 2.4
+  "seg": 2.2
  },
  "onu_salud": {
   "ok": false,
   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
  },
  "onu_ambiente": {
-  "ok": false,
-  "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  "ok": true,
+  "items": 8,
+  "seg": 4.0
  },
  "onu_cultura_educ": {
   "ok": true,
   "items": 8,
-  "seg": 0.1
+  "seg": 0.0
  },
  "onu_desarrollo": {
   "ok": false,
@@ -24,12 +25,12 @@
  "bbc_mundo": {
   "ok": true,
   "items": 8,
-  "seg": 6.9
+  "seg": 6.1
  },
  "dw_es": {
   "ok": true,
   "items": 8,
-  "seg": 10.0
+  "seg": 13.7
  },
  "unafut": {
   "ok": false,
@@ -38,11 +39,11 @@
  "mep": {
   "ok": true,
   "items": 8,
-  "seg": 10.4
+  "seg": 9.9
  },
  "salud": {
   "ok": false,
-  "error": "HTTPError: HTTP Error 403: Forbidden"
+  "error": "HTTPError: HTTP Error 404: Not Found"
  },
  "presidencia": {
   "ok": false,
@@ -51,12 +52,12 @@
  "ucr": {
   "ok": true,
   "items": 8,
-  "seg": 20.8
+  "seg": 17.1
  },
  "tec": {
   "ok": true,
   "items": 1,
-  "seg": 4.9
+  "seg": 4.1
  },
  "ccss": {
   "ok": false,
@@ -64,6 +65,6 @@
  },
  "sinac": {
   "ok": false,
-  "error": "URLError: <urlopen error timed out>"
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>"
  }
 }
