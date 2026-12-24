@@ -2,36 +2,36 @@
  "onu_all": {
   "ok": true,
   "items": 8,
-  "seg": 1.4
+  "seg": 1.2
  },
  "onu_salud": {
   "ok": true,
   "items": 8,
-  "seg": 1.0
+  "seg": 1.1
  },
  "onu_ambiente": {
   "ok": true,
   "items": 8,
-  "seg": 2.9
+  "seg": 2.3
  },
  "onu_cultura_educ": {
-  "ok": false,
-  "error": "ParseError: not well-formed (invalid token): line 1, column 0"
- },
- "onu_desarrollo": {
   "ok": true,
   "items": 8,
-  "seg": 0.0
+  "seg": 0.1
+ },
+ "onu_desarrollo": {
+  "ok": false,
+  "error": "ParseError: not well-formed (invalid token): line 1, column 0"
  },
  "bbc_mundo": {
   "ok": true,
   "items": 8,
-  "seg": 9.1
+  "seg": 6.8
  },
  "dw_es": {
   "ok": true,
   "items": 8,
-  "seg": 23.2
+  "seg": 15.5
  },
  "unafut": {
   "ok": false,
@@ -40,7 +40,7 @@
  "mep": {
   "ok": true,
   "items": 8,
-  "seg": 10.5
+  "seg": 9.4
  },
  "salud": {
   "ok": false,
@@ -53,12 +53,12 @@
  "ucr": {
   "ok": true,
   "items": 8,
-  "seg": 14.5
+  "seg": 15.2
  },
  "tec": {
   "ok": true,
   "items": 1,
-  "seg": 4.5
+  "seg": 4.8
  },
  "ccss": {
   "ok": false,
