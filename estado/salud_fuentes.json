@@ -10,12 +10,12 @@
  "onu_ambiente": {
   "ok": true,
   "items": 8,
-  "seg": 2.4
+  "seg": 3.3
  },
  "onu_cultura_educ": {
   "ok": true,
   "items": 8,
-  "seg": 0.1
+  "seg": 0.2
  },
  "onu_desarrollo": {
   "ok": false,
@@ -24,12 +24,12 @@
  "bbc_mundo": {
   "ok": true,
   "items": 8,
-  "seg": 5.8
+  "seg": 9.1
  },
  "dw_es": {
   "ok": true,
   "items": 8,
-  "seg": 15.1
+  "seg": 16.1
  },
  "unafut": {
   "ok": false,
@@ -38,11 +38,11 @@
  "mep": {
   "ok": true,
   "items": 8,
-  "seg": 10.8
+  "seg": 9.7
  },
  "salud": {
   "ok": false,
-  "error": "HTTPError: HTTP Error 403: Forbidden"
+  "error": "HTTPError: HTTP Error 404: Not Found"
  },
  "presidencia": {
   "ok": false,
@@ -51,12 +51,12 @@
  "ucr": {
   "ok": true,
   "items": 8,
-  "seg": 16.3
+  "seg": 19.4
  },
  "tec": {
   "ok": true,
   "items": 1,
-  "seg": 4.2
+  "seg": 6.6
  },
  "ccss": {
   "ok": false,
