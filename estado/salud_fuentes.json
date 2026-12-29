@@ -2,16 +2,16 @@
  "onu_all": {
   "ok": true,
   "items": 8,
-  "seg": 1.2
+  "seg": 1.6
  },
  "onu_salud": {
-  "ok": true,
-  "items": 8,
-  "seg": 1.4
- },
- "onu_ambiente": {
   "ok": false,
   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+ },
+ "onu_ambiente": {
+  "ok": true,
+  "items": 8,
+  "seg": 3.5
  },
  "onu_cultura_educ": {
   "ok": false,
@@ -29,7 +29,7 @@
  "dw_es": {
   "ok": true,
   "items": 8,
-  "seg": 13.5
+  "seg": 15.2
  },
  "unafut": {
   "ok": false,
@@ -38,7 +38,7 @@
  "mep": {
   "ok": true,
   "items": 8,
-  "seg": 9.2
+  "seg": 10.0
  },
  "salud": {
   "ok": false,
@@ -51,7 +51,7 @@
  "ucr": {
   "ok": true,
   "items": 8,
-  "seg": 14.3
+  "seg": 14.6
  },
  "tec": {
   "ok": true,
