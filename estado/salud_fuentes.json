@@ -7,7 +7,7 @@
  "onu_salud": {
   "ok": true,
   "items": 8,
-  "seg": 1.8
+  "seg": 1.4
  },
  "onu_ambiente": {
   "ok": false,
@@ -24,12 +24,12 @@
  "bbc_mundo": {
   "ok": true,
   "items": 8,
-  "seg": 7.9
+  "seg": 5.4
  },
  "dw_es": {
   "ok": true,
   "items": 8,
-  "seg": 15.0
+  "seg": 18.2
  },
  "unafut": {
   "ok": false,
@@ -38,7 +38,7 @@
  "mep": {
   "ok": true,
   "items": 8,
-  "seg": 10.3
+  "seg": 9.5
  },
  "salud": {
   "ok": false,
@@ -51,12 +51,12 @@
  "ucr": {
   "ok": true,
   "items": 8,
-  "seg": 18.7
+  "seg": 15.8
  },
  "tec": {
   "ok": true,
   "items": 1,
-  "seg": 4.5
+  "seg": 4.4
  },
  "ccss": {
   "ok": false,
