@@ -1,19 +1,22 @@
 {
  "onu_all": {
-  "ok": false,
-  "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  "ok": true,
+  "items": 8,
+  "seg": 0.3
  },
  "onu_salud": {
   "ok": false,
   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
  },
  "onu_ambiente": {
-  "ok": false,
-  "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  "ok": true,
+  "items": 8,
+  "seg": 3.2
  },
  "onu_cultura_educ": {
-  "ok": false,
-  "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+  "ok": true,
+  "items": 8,
+  "seg": 0.1
  },
  "onu_desarrollo": {
   "ok": false,
@@ -22,21 +25,20 @@
  "bbc_mundo": {
   "ok": true,
   "items": 8,
-  "seg": 7.7
+  "seg": 6.6
  },
  "dw_es": {
   "ok": true,
   "items": 8,
-  "seg": 7.6
+  "seg": 20.3
  },
  "unafut": {
   "ok": false,
   "error": "HTTPError: HTTP Error 404: Not Found"
  },
  "mep": {
-  "ok": true,
-  "items": 8,
-  "seg": 12.9
+  "ok": false,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  "salud": {
   "ok": false,
@@ -49,12 +51,12 @@
  "ucr": {
   "ok": true,
   "items": 8,
-  "seg": 17.3
+  "seg": 16.7
  },
  "tec": {
   "ok": true,
   "items": 1,
-  "seg": 4.9
+  "seg": 7.3
  },
  "ccss": {
   "ok": false,
